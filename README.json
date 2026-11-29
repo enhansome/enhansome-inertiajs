@@ -91,7 +91,7 @@
                 "open_issues": 6,
                 "owner": "inertiajs",
                 "repo": "inertia-laravel",
-                "stars": 2492,
+                "stars": 2491,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -108,8 +108,8 @@
                 "id": 207580518,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-26T09:37:25Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-28T17:47:45Z",
+                "open_issues": 10,
                 "owner": "inertiajs",
                 "repo": "inertia-rails",
                 "stars": 1251,
@@ -133,7 +133,7 @@
                 "open_issues": 6,
                 "owner": "inertiajs",
                 "repo": "inertia-django",
-                "stars": 618,
+                "stars": 619,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -270,7 +270,7 @@
                 "id": 352534429,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-21T04:33:15Z",
+                "last_commit": "2026-11-28T12:33:16Z",
                 "open_issues": 0,
                 "owner": "kohkimakimoto",
                 "repo": "inertia-echo",
@@ -400,7 +400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T05:08:01.413Z",
+    "last_updated": "2026-11-29T04:07:18.742Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Inertia.js resources",
