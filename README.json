@@ -18,10 +18,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-13T23:57:28Z",
-                "open_issues": 34,
+                "open_issues": 36,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8149,
+                "stars": 8150,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -39,10 +39,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-13T23:57:28Z",
-                "open_issues": 34,
+                "open_issues": 36,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8149,
+                "stars": 8150,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -60,10 +60,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-13T23:57:28Z",
-                "open_issues": 34,
+                "open_issues": 36,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8149,
+                "stars": 8150,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -88,7 +88,7 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-11-23T20:34:45Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "inertiajs",
                 "repo": "inertia-laravel",
                 "stars": 2491,
@@ -108,7 +108,7 @@
                 "id": 207580518,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:47:45Z",
+                "last_commit": "2026-11-29T17:09:34Z",
                 "open_issues": 10,
                 "owner": "inertiajs",
                 "repo": "inertia-rails",
@@ -400,7 +400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T04:07:18.742Z",
+    "last_updated": "2026-11-30T04:41:31.087Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Inertia.js resources",
