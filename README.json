@@ -21,7 +21,7 @@
                 "open_issues": 36,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8150,
+                "stars": 8153,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -42,7 +42,7 @@
                 "open_issues": 36,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8150,
+                "stars": 8153,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -63,7 +63,7 @@
                 "open_issues": 36,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8150,
+                "stars": 8153,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -108,8 +108,8 @@
                 "id": 207580518,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:09:34Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-30T11:02:17Z",
+                "open_issues": 11,
                 "owner": "inertiajs",
                 "repo": "inertia-rails",
                 "stars": 1251,
@@ -130,7 +130,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-16T19:55:32Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "inertiajs",
                 "repo": "inertia-django",
                 "stars": 619,
@@ -154,7 +154,7 @@
                 "open_issues": 1,
                 "owner": "inertiajs",
                 "repo": "inertia-phoenix",
-                "stars": 507,
+                "stars": 508,
                 "topics": [
                   "elixir",
                   "inertiajs"
@@ -327,7 +327,7 @@
                 "id": 551502208,
                 "language": "Groovy",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:30:31Z",
+                "last_commit": "2026-12-01T10:09:03Z",
                 "open_issues": 4,
                 "owner": "matrei",
                 "repo": "grails-inertia-plugin",
@@ -360,7 +360,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-05T10:39:42Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "spatie",
             "repo": "laravel-data",
             "stars": 1802,
@@ -400,7 +400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:41:31.087Z",
+    "last_updated": "2026-12-01T12:30:14.346Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Inertia.js resources",
