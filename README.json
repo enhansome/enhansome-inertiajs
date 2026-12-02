@@ -17,11 +17,11 @@
                 "id": 174200859,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-13T23:57:28Z",
-                "open_issues": 36,
+                "last_commit": "2026-12-02T02:20:33Z",
+                "open_issues": 37,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8153,
+                "stars": 8168,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -38,11 +38,11 @@
                 "id": 174200859,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-13T23:57:28Z",
-                "open_issues": 36,
+                "last_commit": "2026-12-02T02:20:33Z",
+                "open_issues": 37,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8153,
+                "stars": 8168,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -59,11 +59,11 @@
                 "id": 174200859,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-13T23:57:28Z",
-                "open_issues": 36,
+                "last_commit": "2026-12-02T02:20:33Z",
+                "open_issues": 37,
                 "owner": "inertiajs",
                 "repo": "inertia",
-                "stars": 8153,
+                "stars": 8168,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -91,7 +91,7 @@
                 "open_issues": 7,
                 "owner": "inertiajs",
                 "repo": "inertia-laravel",
-                "stars": 2491,
+                "stars": 2492,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -133,7 +133,7 @@
                 "open_issues": 7,
                 "owner": "inertiajs",
                 "repo": "inertia-django",
-                "stars": 619,
+                "stars": 620,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:14:39.967Z"
@@ -274,7 +274,7 @@
                 "open_issues": 0,
                 "owner": "kohkimakimoto",
                 "repo": "inertia-echo",
-                "stars": 30,
+                "stars": 31,
                 "topics": [
                   "go",
                   "golang",
@@ -360,10 +360,10 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-05T10:39:42Z",
-            "open_issues": 25,
+            "open_issues": 27,
             "owner": "spatie",
             "repo": "laravel-data",
-            "stars": 1802,
+            "stars": 1803,
             "topics": [
               "laravel",
               "php"
@@ -400,7 +400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:30:14.346Z",
+    "last_updated": "2026-12-02T18:43:51.034Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Inertia.js resources",

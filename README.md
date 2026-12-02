@@ -35,28 +35,28 @@
 * [Documentation](http://inertiajs.com) - Official website and documentation.
 * [Twitter](https://twitter.com/inertiajs) - Official Twitter account.
 * [Discord](https://discord.gg/gwgxN8Y) - Official Discord server.
-* [Kitchen sink](https://github.com/inertiajs/demo-v3) ⭐ 73 | 🐛 3 | 🌐 Vue | 📅 2026-11-13 - Demonstration application made with Laravel and Vue.
+* [Kitchen sink](https://github.com/inertiajs/demo-v3) ⭐ 73 | 🐛 6 | 🌐 Vue | 📅 2026-12-02 - Demonstration application made with Laravel and Vue.
 * [Organization](https://github.com/inertiajs) - Official GitHub organization.
 
 ## Adapters
 
 ### Client-side
 
-* `💜` [Vue.js](https://github.com/inertiajs/inertia/tree/master/packages/vue3) ⭐ 8,153 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-13
-* `💜` [React](https://github.com/inertiajs/inertia/tree/master/packages/react) ⭐ 8,153 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-13
-* `💜` [Svelte](https://github.com/inertiajs/inertia/tree/master/packages/svelte) ⭐ 8,153 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-13
+* `💜` [Vue.js](https://github.com/inertiajs/inertia/tree/master/packages/vue3) ⭐ 8,168 | 🐛 37 | 🌐 TypeScript | 📅 2026-12-02
+* `💜` [React](https://github.com/inertiajs/inertia/tree/master/packages/react) ⭐ 8,168 | 🐛 37 | 🌐 TypeScript | 📅 2026-12-02
+* `💜` [Svelte](https://github.com/inertiajs/inertia/tree/master/packages/svelte) ⭐ 8,168 | 🐛 37 | 🌐 TypeScript | 📅 2026-12-02
 
 ### Server-side
 
-* `💜` [Laravel](https://github.com/inertiajs/inertia-laravel) ⭐ 2,491 | 🐛 7 | 🌐 PHP | 📅 2026-11-23
+* `💜` [Laravel](https://github.com/inertiajs/inertia-laravel) ⭐ 2,492 | 🐛 7 | 🌐 PHP | 📅 2026-11-23
 * `💜` [Rails](https://github.com/inertiajs/inertia-rails) ⭐ 1,251 | 🐛 11 | 🌐 Ruby | 📅 2026-11-30
-* `💜` [Django](https://github.com/inertiajs/inertia-django) ⭐ 619 | 🐛 7 | 🌐 Python | 📅 2026-08-16
+* `💜` [Django](https://github.com/inertiajs/inertia-django) ⭐ 620 | 🐛 7 | 🌐 Python | 📅 2026-08-16
 * `💜` [Phoenix](https://github.com/inertiajs/inertia-phoenix) ⭐ 508 | 🐛 1 | 🌐 Elixir | 📅 2026-11-18
 * [Go](https://github.com/petaki/inertia-go) ⭐ 328 | 🐛 0 | 🌐 Go | 📅 2026-11-20
 * `⭐` [Adonis](https://github.com/adonisjs/inertia) ⭐ 160 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27
 * [FastAPI](https://github.com/hxjo/fastapi-inertia) ⭐ 75 | 🐛 3 | 🌐 Python | 📅 2025-05-25
 * [Flask](https://github.com/j0ack/flask-inertia) ⭐ 49 | 🐛 1 | 🌐 Python | 📅 2025-06-24
-* [Echo](https://github.com/kohkimakimoto/inertia-echo) ⭐ 30 | 🐛 0 | 🌐 Go | 📅 2026-11-28
+* [Echo](https://github.com/kohkimakimoto/inertia-echo) ⭐ 31 | 🐛 0 | 🌐 Go | 📅 2026-11-28
 * [Symfony](https://github.com/nytodev/inertia-bundle) ⭐ 30 | 🐛 0 | 🌐 PHP | 📅 2026-11-03
 * [Grails](https://github.com/matrei/grails-inertia-plugin) ⭐ 13 | 🐛 4 | 🌐 Groovy | 📅 2026-12-01
 
@@ -66,7 +66,7 @@
 
 ## Resources
 
-* `⭐` [Data](https://github.com/spatie/laravel-data) ⭐ 1,802 | 🐛 25 | 🌐 PHP | 📅 2026-11-05 - Larave package for working with data objects, with built-in support for Inertia.
+* `⭐` [Data](https://github.com/spatie/laravel-data) ⭐ 1,803 | 🐛 27 | 🌐 PHP | 📅 2026-11-05 - Larave package for working with data objects, with built-in support for Inertia.
 * `⭐` [Navigation](https://github.com/spatie/laravel-navigation) ⭐ 589 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Laravel package for generating menus, breadcrumbs and other navigational elements.
 * `💜` [Starter kit](https://laravel.com/docs/13.x/starter-kits#available-starter-kits) - Laravel's official starter kits for Vue, React and Svelte.
 * [Built with Inertia](https://builtwithinertia.com/) - Showcase of products built with Inertia.js.
@@ -85,4 +85,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
